@@ -33,6 +33,6 @@ _Teaching Assistant, 2017 to 2025_
 
 _Teaching Assistant, 2015 to 2017_
 
-| Course                  | Code  | Term         |
-| ----------------------- | ----- | ------------ |
-| Manufacturing Processes | ME331 | 2015 to 2017 |
+| Course                  | Code  | Term                  |
+| ----------------------- | ----- | --------------------- |
+| Manufacturing Processes | ME331 | Jan to May 2015, 2016 |
