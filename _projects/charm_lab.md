@@ -2,7 +2,7 @@
 layout: page
 title: CHARM Lab
 description: Chanakya Advanced Robotics & Mechatronics Lab
-importance: 1
+importance: 4
 category: work
 ---
 

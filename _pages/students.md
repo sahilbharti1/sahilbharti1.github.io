@@ -11,15 +11,15 @@ I am glad to hear from students who want to work on robotics, manufacturing or c
 
 ## Find an area that fits you
 
-| If you enjoy                | Look at                                                              | Useful background                        |
-| --------------------------- | -------------------------------------------------------------------- | ---------------------------------------- |
-| Programming and robots      | Robot toolpaths, autonomous workcells, digital twins                 | Python, MATLAB or C/C++; RobotStudio     |
-| Simulation                  | Finite element models of forming and fracture                        | ABAQUS or ANSYS; strength of materials   |
-| Mathematics and mechanics   | Plasticity, damage models, analytical methods                        | Engineering mechanics, numerical methods |
-| Building and testing things | Roboforming experiments, heat-assisted forming, fixtures and tooling | CAD, machining, material testing         |
-| Measurement and data        | 3D scanning, digital image correlation, geometric accuracy           | Statistics, Python or MATLAB             |
+| If you enjoy              | Look at                                              | Useful background                        |
+| ------------------------- | ---------------------------------------------------- | ---------------------------------------- |
+| Programming and robots    | Robot toolpaths, autonomous workcells, digital twins | Python, MATLAB or C/C++; RobotStudio     |
+| Simulation                | Finite element models of forming and fracture        | ABAQUS or ANSYS; strength of materials   |
+| Mathematics and mechanics | Plasticity, damage models, analytical methods        | Engineering mechanics, numerical methods |
+| Design                    | Fixtures and tooling for forming                     | CAD, such as SolidWorks or Fusion 360    |
+| Data analysis             | Geometric accuracy and sources of error              | Statistics, Python or MATLAB             |
 
-The [research page]({{ '/research/' | relative_url }}) explains each area and links to the related papers.
+The [research page]({{ '/research/' | relative_url }}) explains each area and links to the related papers, and the [projects page]({{ '/projects/' | relative_url }}) lists current projects.
 
 ## How to get in touch
 
